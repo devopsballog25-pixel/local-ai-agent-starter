@@ -1,0 +1,6 @@
+llama-index==0.14.21
+llama-index-vector-stores-chroma
+llama-index-llms-litellm
+llama-index-embeddings-huggingface
+chromadb==1.5.9
+litellm==1.83.14
